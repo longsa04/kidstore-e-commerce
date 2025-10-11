@@ -60,26 +60,7 @@ Feature and unit tests ensure reliability across checkout, authentication, and b
 
 ## Project Structure
 
-.
-├── backend/ # Admin dashboard, JSON APIs, authentication, and protected pages
-│ ├── api/ # AJAX/REST endpoints for admin operations
-│ ├── assets/ # CSS, JavaScript, and media for admin interface
-│ ├── auth/ # Login controllers, guards, and session management
-│ ├── includes/ # Shared utilities and layout fragments
-│ └── pages/ # Admin pages for products, categories, orders, and customers
-│
-├── config/ # Environment setup, database connection, and Stripe settings
-│
-├── frontend/ # Customer-facing templates, scripts, and assets
-│ ├── actions/ # Cart, checkout, and Stripe interaction scripts
-│ ├── assets/ # Public CSS, JavaScript, and media
-│ ├── pages/ # Storefront pages (home, shop, product, cart, etc.)
-│
-├── includes/ # Common PHP helpers for products, orders, and authentication
-├── tests/ # PHPUnit test cases for backend and checkout features
-├── kidstore.sql # MySQL schema with seed data
-└── README.md
-.
+<details> <summary><strong>Repository Structure</strong></summary> <pre> . ├── backend/ # Admin app (auth, protected pages, APIs) │ ├── api/ # JSON endpoints for admin operations │ ├── assets/ # Admin CSS/JS/media │ ├── auth/ # Login controllers, guards, sessions │ ├── includes/ # Shared utilities and layout fragments │ └── pages/ # Admin pages (products, categories, orders, customers) │ ├── config/ # Environment, DB connector, Stripe settings │ ├── frontend/ # Storefront (public site) │ ├── actions/ # Cart, checkout, Stripe actions & webhook │ ├── assets/ # Public CSS/JS/media │ └── pages/ # Home, shop, product, cart, checkout, etc. │ ├── includes/ # Common PHP helpers (products, orders, auth) ├── tests/ # PHPUnit tests (backend + checkout) ├── kidstore.sql # MySQL schema + seed data └── README.md </pre> </details>
 
 ## Getting Started
 
@@ -120,11 +101,3 @@ Feature and unit tests ensure reliability across checkout, authentication, and b
 - **Testing:** PHPUnit  
 
 ---
-
-## License
-
-This project is open for educational and demo purposes.  
-Feel free to modify and use it for learning or development.
-
-## Project Structure
-
