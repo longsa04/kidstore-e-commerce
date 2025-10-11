@@ -58,6 +58,29 @@ Feature and unit tests ensure reliability across checkout, authentication, and b
 - Shared helpers for authentication, routing, and UI components.  
 - Easy to extend and deploy on any PHP-compatible hosting.
 
+## Project Structure
+
+.
+├── backend/ # Admin dashboard, JSON APIs, authentication, and protected pages
+│ ├── api/ # AJAX/REST endpoints for admin operations
+│ ├── assets/ # CSS, JavaScript, and media for admin interface
+│ ├── auth/ # Login controllers, guards, and session management
+│ ├── includes/ # Shared utilities and layout fragments
+│ └── pages/ # Admin pages for products, categories, orders, and customers
+│
+├── config/ # Environment setup, database connection, and Stripe settings
+│
+├── frontend/ # Customer-facing templates, scripts, and assets
+│ ├── actions/ # Cart, checkout, and Stripe interaction scripts
+│ ├── assets/ # Public CSS, JavaScript, and media
+│ ├── pages/ # Storefront pages (home, shop, product, cart, etc.)
+│
+├── includes/ # Common PHP helpers for products, orders, and authentication
+├── tests/ # PHPUnit test cases for backend and checkout features
+├── kidstore.sql # MySQL schema with seed data
+└── README.md
+.
+
 ## Getting Started
 
 1. **Import the database**
