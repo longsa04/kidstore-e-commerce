@@ -60,34 +60,23 @@ Feature and unit tests ensure reliability across checkout, authentication, and b
 
 ## Project Structure
 
-<details>
-<summary><strong>Click to expand the full directory layout</strong></summary>
+Below is the directory structure of the KidStore project:
 
-KidStore/
-├── backend/                         # Admin dashboard (secure area)
-│   ├── api/                         # REST endpoints for admin operations
-│   ├── assets/                      # Admin CSS, JS, and media files
-│   ├── auth/                        # Login controllers, session guards
-│   ├── includes/                    # Shared utilities, templates, and partials
-│   └── pages/                       # Admin views (products, orders, users, etc.)
-│
-├── config/                          # App configuration (DB, Stripe, environment)
-│
-├── frontend/                        # Storefront for customers
-│   ├── actions/                     # Cart, checkout, Stripe session, and webhooks
-│   ├── assets/                      # Public CSS, JS, and media
-│   └── pages/                       # Store pages (home, shop, product, cart, checkout)
-│
-├── includes/                        # Global PHP helpers (auth, orders, utilities)
-│
-├── tests/                           # PHPUnit tests for backend & checkout
-│
-├── kidstore.sql                     # MySQL schema with sample data
-│
-└── README.md                        # Project documentation
-
-</details>
-
+- backend/: Contains the admin dashboard, JSON APIs, authentication, and protected pages.
+    - api/: AJAX/REST endpoints for admin operations.
+    - assets/: CSS, JavaScript, and media files for the admin interface.
+    - auth/: Login controllers, guards, and session management.
+    - includes/: Shared utilities and layout fragments for the admin dashboard.
+    - pages/: Admin pages for managing products, categories, orders, and customers.
+- config/: Configuration files for environment setup, database connection, and Stripe settings.
+- frontend/: Customer-facing templates, scripts, and assets.
+    - actions/: Scripts for cart, checkout, and Stripe payment interactions.
+    - assets/: Public CSS, JavaScript, and media files for the storefront.
+    - pages/: Storefront pages including home, shop, product, and cart.
+- includes/: Common PHP helper functions for products, orders, and authentication.
+- tests/: PHPUnit test cases for backend and checkout functionality.
+- kidstore.sql: MySQL schema with seed data for the database.
+  
 ## Getting Started
 
 1. **Import the database**
