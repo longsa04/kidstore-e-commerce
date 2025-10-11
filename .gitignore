@@ -1,0 +1,26 @@
+# Ignore vendor folder
+vendor
+# Ignore node_modules folder
+node_modules
+
+# Ignore .idea folder
+.idea
+# Ignore .env file
+.env
+# Ignore .DS_Store file
+.DS_Store
+# Ignore .phpstorm.meta.php file
+.phpstorm.meta.php
+# Ignore .php-cs-fixer.cache file
+.php-cs-fixer.cache
+# Ignore .vscode folder
+.vscode
+# Ignore .phpunit.result.cache file
+.phpunit.result.cache
+# Ignore .phpunit.result.cache file
+.phpunit.result.cache
+# Ignore local credential hints
+username_password.txt
+
+composer.lock
+composer.json
